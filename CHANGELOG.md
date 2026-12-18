@@ -1,3 +1,9 @@
+## 1.1.0 (2026-12-18)
+
+### ✨ New Features
+
+* Added patch to prevent auto-update from Play store
+
 ## 1.0.0 (2026-12-15)
 
 ### ✨ New Features
